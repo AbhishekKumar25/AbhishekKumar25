@@ -46,9 +46,6 @@ With **7+ years of experience** delivering data-driven solutions in **capital ma
 
 ![Profile Views](https://komarev.com/ghpvc/?username=YourGitHubUsername&color=blue&style=flat-square)
 
-### 🏆 GitHub Trophy  
-![GitHub Trophy](https://github-profile-trophy.vercel.app/?username=YourGitHubUsername&theme=onedark&no-frame=true&margin-w=15)
-
 ### 📊 Contribution Streak  
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YourGitHubUsername&theme=dark&hide_border=true)](https://git.io/streak-stats)
 
